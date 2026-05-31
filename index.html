@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Dimasjembot - Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="landing" class="page active">
+    <h1>🎰 DIMASJEMBOT</h1>
+    <p>Demo Slot - Khusus Riset</p>
+    <button onclick="showLogin()">Login</button>
+    <button onclick="showRegister()">Register</button>
+  </div>
+
+  <div id="login" class="page">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username" value="demo">
+    <input type="password" id="password" placeholder="Password" value="123">
+    <button onclick="login()">Masuk</button>
+    <button onclick="backToLanding()">Kembali</button>
+  </div>
+
+  <div id="dashboard" class="page">
+    <h2>Halo, <span id="user-name">Player</span></h2>
+    <p>Saldo: Rp <strong><span id="balance">5.000.000</span></strong></p>
+    <button onclick="playGame()" class="big-btn">🎰 Main Slot</button>
+    <button onclick="logout()">Logout</button>
+    <h3>Riwayat</h3>
+    <ul id="history"></ul>
+  </div>
+
+  <div id="game" class="page">
+    <h2>🎰 SLOT MACHINE</h2>
+    <div class="slot-container">
+      <div class="reel" id="reel1">🍒</div>
+      <div class="reel" id="reel2">🔔</div>
+      <div class="reel" id="reel3">⭐</div>
+    </div>
+    <button onclick="spin()" class="big-btn">SPIN - Rp10.000</button>
+    <button onclick="backToDashboard()">Kembali</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
